@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercícios JavaScript</title>
+</head>
+<body>
+
+    <h1>Exercícios</h1>
+
+    <ul>
+        <li><a href="contador.html">Contador Interativo</a></li>
+        <li><a href="validacao.html">Validação de Formulário</a></li>
+    </ul>
+
+</body>
+</html>
